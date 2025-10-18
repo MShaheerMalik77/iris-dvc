@@ -1,0 +1,14 @@
+/config.local
+/tmp
+/cache
+
+.venv/
+
+
+.dvc/cache/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
